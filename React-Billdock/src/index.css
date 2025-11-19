@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+.hero-bg-1 {
+  background: linear-gradient(120deg, #4361ee 0%, #3a0ca3 100%);
+}
+.hero-bg-2 {
+  background: linear-gradient(120deg, #f72585 0%, #7209b7 100%);
+}
+.hero-bg-3 {
+  background: linear-gradient(120deg, #4cc9f0 0%, #3a0ca3 100%);
+}
+.hero-bg-4 {
+  background: linear-gradient(120deg, #ff9e00 0%, #ff6b00 100%);
+}
+
+body.fade-out {
+  opacity: 2;
+  transition: opacity 0.3s ease-out;
+}
+
+html,
+body {
+  background-color: #111827;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+
