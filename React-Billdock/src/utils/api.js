@@ -1,4 +1,4 @@
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = "https://billdock-backend-29zu.onrender.com";
 
 export async function apiCall(endpoint, method = "GET", body = null, token = null) {
   const headers = {
